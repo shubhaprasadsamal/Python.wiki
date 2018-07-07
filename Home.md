@@ -11,6 +11,8 @@ https://github.com/jmportilla/Complete-Python-Bootcamp
 
 In Linux: PWD (Print Working Directory)
 
+Variables are immutable but lists are mutable
+
  # Code From JupyterNoteBook:
 
 my_sal = 100
