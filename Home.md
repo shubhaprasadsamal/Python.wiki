@@ -8,3 +8,62 @@ https://github.com/Pierian-Data/Complete-Python-3-Bootcamp
 The older Python 2 Notebooks can be found here:
 
 https://github.com/jmportilla/Complete-Python-Bootcamp
+
+Code Fron JupyterNoteBook:
+
+my_sal = 100
+my_rate = .25
+my_tax = my_sal * my_rate
+my_tax 
+Result: 25.0
+
+type(my_tax)
+Result: float
+
+my_string = "shitansu"
+[position:stop:step]
+my_string[3:6]
+Result: ’tan'
+
+my_string[-3:-6:-1]
+Result: ’nat'
+
+name = "shitansu"
+name[0]
+Result: ’s’
+
+name = name[1]
+name
+Result: ’h’
+
+name[1:]
+Result: ’hitansu'
+
+name = name[1:]
+'D'+name
+Result: ’Dhitansu'
+
+name1 = 'it's beutiful'
+
+Result:  File "<ipython-input-62-8a1ba10f6749>", line 1
+    name1 = 'it's beutiful'
+                ^
+SyntaxError: invalid syntax
+
+name1 = " it's beutiful"
+name+name1
+Result: ”Hello world it's beutiful"
+
+name = ‘Hello world'
+name.upper()
+Result: ’HELLO WORLD'
+
+name.lower()
+Result: ’hello world'
+
+x = "Hi this is a string with india"
+x.split()
+Result: [‘Hi', 'this', 'is', 'a', 'string', 'with', 'india']
+
+x.split('i')
+Result: [‘H’, ' th', 's ', 's a str', 'ng w', 'th ', 'nd', 'a']
