@@ -13,6 +13,8 @@ In Linux: PWD (Print Working Directory)
 
 Variables are immutable but lists are mutable
 
+POP()
+
  # Code From JupyterNoteBook:
 
 my_sal = 100
