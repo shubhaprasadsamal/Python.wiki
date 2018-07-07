@@ -14,6 +14,8 @@ In Linux: PWD (Print Working Directory)
 Variables are immutable but lists are mutable
 
 POP()
+sort()
+reverse()
 
  # Code From JupyterNoteBook:
 
