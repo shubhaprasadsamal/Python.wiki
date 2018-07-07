@@ -9,7 +9,9 @@ The older Python 2 Notebooks can be found here:
 
 https://github.com/jmportilla/Complete-Python-Bootcamp
 
-Code Fron JupyterNoteBook:
+In Linux: PWD (Print Working Directory)
+
+ # Code Fron JupyterNoteBook:
 
 my_sal = 100
 my_rate = .25
