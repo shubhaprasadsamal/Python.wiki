@@ -11,7 +11,7 @@ https://github.com/jmportilla/Complete-Python-Bootcamp
 
 In Linux: PWD (Print Working Directory)
 
- # Code Fron JupyterNoteBook:
+ # Code From JupyterNoteBook:
 
 my_sal = 100
 my_rate = .25
