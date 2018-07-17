@@ -75,3 +75,26 @@ Result: [‘Hi', 'this', 'is', 'a', 'string', 'with', 'india']
 
 x.split('i')
 Result: [‘H’, ' th', 's ', 's a str', 'ng w', 'th ', 'nd', 'a']
+
+
+# integer to list of integer:
+
+a = []
+c = 1
+a+[c] = [1]
+
+# String to List:
+
+1. 
+b= 'adbcj'
+b.split() = ['adbcj']
+
+2.
+b= 'adbcj'
+list(b) = ['a', 'd', 'b', 'c', 'j']
+
+# Touple to List:
+
+b= ('adbcj','dfere')
+list(b) = ['adbcj', 'dfere']
+
