@@ -98,3 +98,28 @@ list(b) = ['a', 'd', 'b', 'c', 'j']
 b= ('adbcj','dfere')
 list(b) = ['adbcj', 'dfere']
 
+* Step - 1
+
+from IPython.display import clear_output
+
+def display_board(board):
+    print(board[7]+'|'+board[8]+'|'+board[9])
+    print('-|-|-')
+    print(board[4]+'|'+board[5]+'|'+board[6])
+    print('-|-|-')
+    print(board[1]+'|'+board[2]+'|'+board[3])
+    print('-|-|-')
+
+* Step - 2
+
+def player_input():
+    
+    
+    player1 = input("Please pick a marker 'X' or 'O'")
+    
+    print('Player1 will go first with'+player1+' ! Are you ready to play?')
+    input1 = input("Enter Yes or No")
+    input2 = input('Now type the key')
+    display_board(board)
+    
+
